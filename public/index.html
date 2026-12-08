@@ -375,6 +375,19 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
  #leagues div[style*="dashed"] div[style*="font-size:15px"]{font-size:13px!important}
  #leagues div[style*="dashed"] a{padding:10px 14px!important;font-size:14px}
 }
+
+.seg{display:inline-flex;gap:6px;background:#141317;border:1px solid #2C2930;border-radius:16px;padding:5px;margin-bottom:22px}
+.seg button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:10px 18px;background:transparent;color:#B9B3BC;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:44px}
+.seg button b{font-size:15px;color:#F2EEE9}
+.seg button span{font-size:12px}
+.seg button.on{background:#FF8A4C;color:#0B0B0D}
+.seg button.on b{color:#0B0B0D}
+@media (max-width:768px){
+ .seg{display:flex;margin-bottom:12px;padding:4px}
+ .seg button{flex:1;padding:7px 10px;min-height:0;align-items:center}
+ .seg button b{font-size:13px}
+ .seg button span{font-size:10px}
+}
 </style>
 </head>
 <body>
@@ -419,7 +432,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 <div class="grid stats" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:28px">
 <div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">1st Edition</div><div class="serif" style="font-size:34px;margin-top:6px">1,800+ ran</div></div>
-<div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">2nd Edition · expected</div><div class="serif" style="font-size:34px;margin-top:6px">5,000 runners</div></div>
+<div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">2nd Edition · expected</div><div class="serif" style="font-size:34px;margin-top:6px">10,000 runners</div></div>
 <div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">Ran with us</div><div class="serif" style="font-size:34px;margin-top:6px">Poorna Malavath</div><div class="hide-m" style="font-size:14px;color:#B9B3BC;margin-top:6px;line-height:1.45">From Telangana. Became the youngest girl to summit Mount Everest in 2014, at just 13.</div></div>
 </div>
 </section>
@@ -447,10 +460,12 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <p class="lead squad-lead" style="max-width:620px;font-size:17px">Rally 5 to 100 people. One captain starts the group, everyone joins with the group code. The bigger your group, the higher you climb the leaderboard.</p>
 <div style="font-size:22px;font-weight:700;margin-bottom:14px"><span style="color:#FF8A4C">1 ·</span> Who's coming with you?</div>
 <div id="groupTypes" class="scroller" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px"></div>
+<div style="font-size:22px;font-weight:700;margin-bottom:14px"><span style="color:#FF8A4C">2 ·</span> Which race?</div>
+<div id="groupRace" class="seg" role="radiogroup" aria-label="Race for your group"><button type="button" data-race="5K" role="radio"><b>5K Fun Run</b><span>₹399 early bird</span></button><button type="button" data-race="10K" role="radio"><b>10K Timed Run</b><span>₹499 early bird</span></button></div>
 <div style="display:flex;flex-wrap:wrap;gap:16px">
 <div class="card" style="flex:3 1 440px;min-width:0;border-radius:24px;padding:28px">
 <div id="groupPane">
-<div style="font-size:22px;font-weight:700"><span style="color:#FF8A4C">2 ·</span> How big is your <span id="groupWord">friend group</span>?</div>
+<div style="font-size:22px;font-weight:700"><span style="color:#FF8A4C">3 ·</span> How big is your <span id="groupWord">friend group</span>?</div>
 <div style="display:flex;align-items:baseline;gap:14px;margin-top:10px"><span id="sizeNum" class="serif" style="font-size:56px;line-height:1">12</span><span style="font-size:16px;color:#B9B3BC">runners</span></div>
 <label style="display:block;margin-top:18px"><span class="sr">Group size</span><input id="size" type="range" min="5" max="100" step="1" value="12" style="width:100%;accent-color:#FF8A4C;height:28px"></label>
 <div id="quick" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"></div>
@@ -533,16 +548,16 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 
 <section id="road" class="wrap" data-tab="prizes">
 <div class="eyebrow">Community unlocks</div>
-<h2 class="h2" style="margin-bottom:8px">road to 5,000</h2>
+<h2 class="h2" style="margin-bottom:8px">road to 10,000</h2>
 <p class="lead">Every sign-up moves the bar. Hit a milestone, everyone unlocks it.</p>
 <div class="card" style="border-radius:24px;padding:28px">
-<div style="display:flex;justify-content:space-between;font-size:14px;color:#B9B3BC"><span>Registrations open 20 December</span><span>Goal: 5,000</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;color:#B9B3BC"><span>Registrations open 20 December</span><span>Goal: 10,000</span></div>
 <div style="height:14px;background:#1E1C22;border-radius:999px;margin-top:12px;overflow:hidden"><div style="width:0%;height:100%;background:linear-gradient(90deg,#FF8A4C,#FFB48A);border-radius:999px"></div></div>
 <div class="grid ms-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px">
-<div class="ms"><div style="font-weight:700;color:#8C8790">1,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Celebrity guest reveal</div></div>
-<div class="ms"><div style="font-weight:700;color:#8C8790">2,500 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Bonus medal design</div></div>
-<div class="ms"><div style="font-weight:700;color:#8C8790">4,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Post-run concert</div></div>
-<div class="ms"><div style="font-weight:700;color:#8C8790">5,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Free health checks for all finishers</div></div>
+<div class="ms"><div style="font-weight:700;color:#8C8790">2,500 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Celebrity guest reveal</div></div>
+<div class="ms"><div style="font-weight:700;color:#8C8790">5,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Bonus medal design</div></div>
+<div class="ms"><div style="font-weight:700;color:#8C8790">7,500 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Post-run concert</div></div>
+<div class="ms"><div style="font-weight:700;color:#8C8790">10,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Free health checks for all finishers</div></div>
 </div>
 </div>
 </section>
@@ -657,13 +672,14 @@ var qBox=$('quick');
 [5,10,25,50,100].forEach(function(v){var b=el('button','q tap',String(v));b.type='button';b.onclick=function(){s.size=v;$('size').value=v;render()};qBox.appendChild(b)});
 var tBox=$('tiers');
 T.forEach(function(t){var d=el('div','tier');d.appendChild(el('div',null,t.name)).style.cssText='font-weight:700;font-size:15px';var m=el('div',null,t.min+'+');m.style.cssText='font-size:12px;opacity:.75;margin-top:2px';d.appendChild(m);tBox.appendChild(d)});
-document.querySelectorAll('.race').forEach(function(b){b.onclick=function(){s.race=b.dataset.race;render()}});
+document.querySelectorAll('.race,#groupRace button').forEach(function(b){b.onclick=function(){s.race=b.dataset.race;render()}});
 $('size').addEventListener('input',function(e){s.size=Number(e.target.value);render()});
 document.querySelectorAll('.reveal').forEach(function(b){b.setAttribute('aria-expanded','false');b.onclick=function(){var o=b.classList.toggle('open');b.setAttribute('aria-expanded',String(o))}});
 
 function render(){
  var cur=R[s.race];
  document.querySelectorAll('.race').forEach(function(b){var on=b.dataset.race===s.race;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))});
+ document.querySelectorAll('#groupRace button').forEach(function(b){var on=b.dataset.race===s.race;b.classList.toggle('on',on);b.setAttribute('aria-checked',String(on))});
  $('unlockTitle').textContent='Unlocked with '+cur.name;
  var u=$('unlocks');u.innerHTML='';cur.unlocks.forEach(function(x){u.appendChild(el('span','chip',x))});
  var gt=G.filter(function(g){return g[0]===s.gtype})[0]||G[1];
