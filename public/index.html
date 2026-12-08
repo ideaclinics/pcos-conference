@@ -222,39 +222,150 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 @media (max-width:640px){
  .photos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}
  .tiers{grid-template-columns:repeat(3,minmax(0,1fr))!important}
- .bar-inner{flex-direction:column;align-items:stretch!important;text-align:center}
+}
+
+.tabbar{display:none}
+@media (max-width:768px){
+ .site-h{padding:10px 16px!important}
+ .site-h img{height:30px!important}
+ .site-h .serif{font-size:18px!important}
+ .site-nav{display:none!important}
+ .hero{padding:8px 16px 14px!important;gap:12px!important}
+ .hero-row{gap:12px!important}
+ .hero-text{gap:10px!important}
+ .hero-chips{gap:6px!important}
+ .hero-chips span{font-size:11px!important;padding:5px 9px!important;border-radius:8px!important}
+ .hero-h1{font-size:54px!important}
+ .hero-date{font-size:15px!important}
+ .hero-p,.track,.hide-m,.blurb,.bar-text{display:none!important}
+ .hero-vid-wrap{flex:1 1 100%!important}
+ .hero-vid{max-width:none!important;aspect-ratio:16/9!important;transform:none!important;border-radius:16px!important;box-shadow:0 0 0 3px rgba(255,138,76,.25)!important}
+ .hero-vid video{object-position:center 60%}
+ .hero-cta{margin-top:0!important;gap:8px!important;flex-wrap:nowrap!important}
+ .hero-cta>*{flex:1 1 0;padding:10px 12px!important;font-size:14px!important;text-align:center;justify-content:center}
+ .hero-cta a{display:flex;align-items:center}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin-top:4px!important}
+ .stats .card{padding:10px!important;border-radius:12px!important}
+ .stats .eyebrow{font-size:9px!important;letter-spacing:.08em!important}
+ .stats .serif{font-size:17px!important;margin-top:4px!important;line-height:1.1}
+ .tabbar{display:flex;position:sticky;top:0;z-index:20;gap:5px;overflow-x:auto;padding:10px 12px;background:rgba(11,11,13,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #1E1C22;scrollbar-width:none}
+ .tabbar::-webkit-scrollbar{display:none}
+ .tabbar button{flex:none;font:inherit;font-size:13px;font-weight:600;padding:8px 11px;border-radius:999px;border:1px solid #2C2930;background:#141317;color:#B9B3BC;cursor:pointer}
+ .tabbar button[aria-selected="true"]{background:#FF8A4C;border-color:#FF8A4C;color:#0B0B0D}
+ body.tabbed main section[data-tab]{display:none}
+ body.tabbed main section[data-tab].show{display:block}
+ .wrap{padding:18px 16px 6px!important}
+ .eyebrow{font-size:10px!important}
+ .h2,section h2.serif{font-size:26px!important;margin:4px 0 12px!important}
+ .lead{font-size:14px!important;margin-bottom:12px!important}
+ .card{padding:14px!important;border-radius:14px!important}
+ .race-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+ .race{padding:14px!important;border-radius:16px!important}
+ .race .serif{font-size:22px!important;margin-top:8px!important}
+ .race span[style*="font-size:30px"]{font-size:20px!important}
+ .race s{font-size:13px!important}
+ .race span[style*="margin-top:18px"]{margin-top:8px!important;gap:6px!important}
+ .race span[style*="text-transform:uppercase;background"]{font-size:9px!important;padding:3px 6px!important}
+ .chip{font-size:12px!important;padding:6px 9px!important;border-radius:9px!important}
+ #unlocks{gap:6px!important}
+ #squad>div[style*="font-size:22px"]{font-size:17px!important;margin-bottom:8px!important}
+ .scroller{flex-wrap:nowrap!important;overflow-x:auto;margin-bottom:12px!important;padding-bottom:2px;scrollbar-width:none}
+ .scroller::-webkit-scrollbar{display:none}
+ .gt{flex:none;font-size:13px!important;min-height:36px!important;padding:6px 12px!important}
+ #squad .card,#squad div[style*="flex:2 1 320px"]{padding:16px!important;border-radius:16px!important;gap:8px!important}
+ #groupPane>div:first-child{font-size:17px!important}
+ #sizeNum{font-size:38px!important}
+ #squad label{margin-top:8px!important}
+ #quick{margin-top:6px!important}
+ .q{min-height:34px!important;padding:6px 10px!important;font-size:13px!important}
+ #groupPane>div[style*="margin-top:26px"]{margin-top:12px!important}
+ .tiers{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:4px!important}
+ .tier{padding:7px 4px!important;border-radius:9px!important;text-align:center}
+ .tier div{font-size:11px!important}
+ #nextHint{font-size:13px!important;margin-top:8px!important}
+ #tierName{font-size:30px!important}
+ #perks li{font-size:13px!important}
+ #total{font-size:26px!important}
+ #ctaText{padding:12px!important;font-size:14px!important}
+ #waLink{padding:11px!important;font-size:14px!important}
+ .reveal-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+ .reveal{min-height:104px!important;padding:12px!important;border-radius:14px!important}
+ .reveal .serif{font-size:16px!important;margin-top:6px!important}
+ .reveal span[style*="font-size:13px"]{font-size:11px!important;margin-top:4px!important}
+ .reveal .eyebrow{font-size:9px!important}
+ .vault-grid{grid-template-columns:1fr 1fr!important;gap:8px!important}
+ .vault-grid>div{padding:12px!important;border-radius:14px!important}
+ .vault-grid>div:last-child{grid-column:span 2}
+ .vault-grid h3{font-size:17px!important;margin-top:4px!important}
+ .vault-grid div[style*="margin-top:10px"]{margin-top:4px!important;font-size:12px!important}
+ .fame-grid{grid-template-columns:1fr 1fr!important;gap:8px!important}
+ .fame-grid>div{padding:12px!important;border-radius:14px!important}
+ .fame-grid h3{font-size:18px!important}
+ .fame-grid span[style*="Record"],.fame-grid div>span[style*="font-size:13px"]{display:none}
+ .fame-grid span[style*="font-size:44px"]{font-size:22px!important}
+ .fame-grid div[style*="margin-top:4px"]{flex-direction:column;align-items:flex-start!important}
+ .fame-grid ol{margin-top:8px!important;gap:6px!important}
+ .pod{padding:6px 8px!important;gap:6px!important;font-size:12px;border-radius:9px!important}
+ .medal{width:20px!important;height:20px!important;font-size:11px}
+ .ms-grid{grid-template-columns:1fr 1fr!important;gap:8px!important;margin-top:12px!important}
+ .ms{font-size:13px}
+ #road .card{padding:14px!important}
+ .league-grid{grid-auto-flow:column;grid-template-columns:none!important;grid-auto-columns:62%;overflow-x:auto;gap:8px!important;scrollbar-width:none}
+ .league-grid .card{padding:12px!important}
+ #leagues div[style*="dashed"]{padding:14px!important;margin-top:10px!important}
+ .photos{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:96px!important;gap:6px!important}
+ .photos div{border-radius:10px!important}
+ .photos .big{grid-column:span 2!important;grid-row:span 2!important}
+ .reel-grid{grid-auto-flow:column;grid-template-columns:none!important;grid-auto-columns:46%;overflow-x:auto;gap:8px!important;margin-top:8px!important;scrollbar-width:none}
+ .reel .pic{aspect-ratio:3/4!important}
+ .reel>div[style*="padding:16px"]{padding:8px 10px!important}
+ .reel>div div[style*="font-size:17px"]{font-size:13px!important}
+ .reel .play svg{width:40px;height:40px}
+ .venue-img{min-height:150px!important;flex:1 1 100%!important}
+ .venue-img img{min-height:150px!important;max-height:180px}
+ #venue .card{padding:14px!important;gap:6px!important}
+ #venue h2{font-size:22px!important}
+ #venue div[style*="flex-wrap:wrap;gap:16px"]{gap:10px!important}
+ #about div[style*="font-size:16px"]{font-size:14px!important;gap:10px!important}
+ details{padding:12px 14px!important;border-radius:12px!important}
+ details summary{font-size:14px!important}
+ details p{font-size:13px!important}
+ footer{padding:20px 16px 12px!important;font-size:12px!important}
+ .sticky-bar{bottom:10px!important;padding:0 12px!important}
+ .bar-inner{padding:6px!important;flex-direction:row!important}
+ .bar-inner>span:last-child{flex:1;text-align:center;padding:11px!important;font-size:14px!important}
 }
 </style>
 </head>
 <body>
 <div style="width:100%;padding-bottom:96px">
 
-<header style="max-width:1160px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<header class="site-h" style="max-width:1160px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
 <div style="display:flex;align-items:center;gap:12px"><span style="background:#FFFFFF;border-radius:12px;padding:6px 10px;display:flex;align-items:center"><img src="/img/idea-clinics-logo.webp" alt="IDEA Clinics" width="64" height="40" style="height:40px;width:auto;display:block"></span><span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8C8790">presents</span><span class="serif" style="font-size:24px;font-weight:600">Run for Her</span></div>
-<nav aria-label="Sections" style="display:flex;flex-wrap:wrap;gap:22px;font-size:14px"><a href="#pick">Pick a race</a><a href="#squad">Group challenge</a><a href="#vault">Prizes</a><a href="#faq">FAQ</a><a href="#venue">Venue</a></nav>
+<nav class="site-nav" aria-label="Sections" style="display:flex;flex-wrap:wrap;gap:22px;font-size:14px"><a href="#pick">Pick a race</a><a href="#squad">Group challenge</a><a href="#vault">Prizes</a><a href="#faq">FAQ</a><a href="#venue">Venue</a></nav>
 </header>
 
 <main>
-<section style="max-width:1160px;margin:0 auto;padding:40px 24px 32px;display:flex;flex-direction:column;gap:22px">
-<div style="display:flex;flex-wrap:wrap;gap:32px;align-items:center">
-<div style="flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;flex-wrap:wrap;gap:10px">
+<section class="hero" style="max-width:1160px;margin:0 auto;padding:40px 24px 32px;display:flex;flex-direction:column;gap:22px">
+<div class="hero-row" style="display:flex;flex-wrap:wrap;gap:32px;align-items:center">
+<div class="hero-text" style="flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<div class="hero-chips" style="display:flex;flex-wrap:wrap;gap:10px">
 <span style="background:#FF8A4C;color:#0B0B0D;font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px">5K FUN RUN</span>
 <span style="background:#F2EEE9;color:#0B0B0D;font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px">10K TIMED RUN</span>
 <span style="border:1px solid #3A2A22;color:#FF8A4C;font-weight:600;font-size:15px;padding:10px 16px;border-radius:10px">2nd Edition</span>
 </div>
-<h1 class="serif" style="margin:0;font-weight:600;font-size:clamp(60px,10vw,136px);line-height:.9;letter-spacing:-.03em">run<br><em style="font-weight:500;color:#FF8A4C">for her.</em><span class="sr"> Run for Her 2027: 5K and 10K run in Hyderabad</span></h1>
-<p style="margin:0;font-size:clamp(20px,2.4vw,28px);font-weight:600;line-height:1.3">Hyderabad's women's health run<br><span style="color:#B9B3BC;font-weight:500"><time datetime="2027-03-21">Sunday 21 March 2027</time> · Gachibowli Stadium · flag-off at dawn</span></p>
-<p style="margin:0;max-width:560px;font-size:17px;line-height:1.55;color:#B9B3BC">Not everyone finishes. You will. Bring your friends, your office, your club. Groups of 5 to 100 level up and unlock rewards together.</p>
+<h1 class="serif hero-h1" style="margin:0;font-weight:600;font-size:clamp(60px,10vw,136px);line-height:.9;letter-spacing:-.03em">run<br><em style="font-weight:500;color:#FF8A4C">for her.</em><span class="sr"> Run for Her 2027: 5K and 10K run in Hyderabad</span></h1>
+<p class="hero-date" style="margin:0;font-size:clamp(20px,2.4vw,28px);font-weight:600;line-height:1.3">Hyderabad's women's health run<br><span style="color:#B9B3BC;font-weight:500"><time datetime="2027-03-21">Sunday 21 March 2027</time> · Gachibowli Stadium · flag-off at dawn</span></p>
+<p class="hero-p" style="margin:0;max-width:560px;font-size:17px;line-height:1.55;color:#B9B3BC">Not everyone finishes. You will. Bring your friends, your office, your club. Groups of 5 to 100 level up and unlock rewards together.</p>
 </div>
-<div style="flex:2 1 320px;min-width:0;display:flex;justify-content:center">
-<div style="position:relative;width:100%;max-width:300px;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#141317;transform:rotate(-3deg);box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 6px rgba(255,138,76,.25)">
+<div class="hero-vid-wrap" style="flex:2 1 320px;min-width:0;display:flex;justify-content:center">
+<div class="hero-vid" style="position:relative;width:100%;max-width:300px;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#141317;transform:rotate(-3deg);box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 6px rgba(255,138,76,.25)">
 <video autoplay muted loop playsinline preload="metadata" poster="/img/run-for-her-hero-poster.webp" width="540" height="960" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block" aria-label="Runners at the 1st Edition of Run for Her, Gachibowli Stadium"><source src="/img/run-for-her-hero.mp4" type="video/mp4"></video>
 <div style="position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:linear-gradient(180deg,rgba(11,11,13,0),rgba(11,11,13,.85));display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#FF8A4C">1st Edition</span><a href="https://www.youtube.com/shorts/AtWRIwx3qmg" target="_blank" rel="noopener" style="font-size:13px;font-weight:600;color:#F2EEE9;text-decoration:none">Watch with sound ↗</a></div>
 </div>
 </div>
 </div>
-<div style="margin-top:8px" aria-hidden="true">
+<div class="track" style="margin-top:8px" aria-hidden="true">
 <div style="position:relative;height:64px;border-radius:999px;background:repeating-linear-gradient(180deg,#8A3B1A 0 10px,#A9461E 10px 12px);overflow:hidden">
 <div style="position:absolute;left:0;right:0;top:50%;height:2px;background:repeating-linear-gradient(90deg,#F2EEE9 0 18px,transparent 18px 34px)"></div>
 <div style="position:absolute;left:3%;top:0;bottom:0;width:8px;background:repeating-linear-gradient(180deg,#F2EEE9 0 8px,#0B0B0D 8px 16px)"></div>
@@ -262,24 +373,27 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 <div style="display:flex;justify-content:space-between;padding:8px 3% 0;font-size:13px;font-weight:600;color:#B9B3BC"><span>START</span><span>2.5K</span><span>5K</span><span>7.5K</span><span>10K FINISH</span></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
+<div class="hero-cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
 <span style="background:#F2EEE9;color:#0B0B0D;padding:12px 26px;border-radius:14px;font-weight:700;font-size:17px;box-shadow:0 10px 30px rgba(255,138,76,.18);display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#A9461E">Coming soon</span><span>Registrations open 20 December</span></span>
 <a class="tap" href="#squad" style="background:#17161A;color:#F2EEE9;text-decoration:none;padding:18px 26px;border-radius:14px;font-weight:600;font-size:17px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 24px rgba(0,0,0,.5)">Start a group of 5–100</a>
 </div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:28px">
+<div class="grid stats" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:28px">
 <div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">1st Edition</div><div class="serif" style="font-size:34px;margin-top:6px">1,800+ ran</div></div>
 <div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">2nd Edition · expected</div><div class="serif" style="font-size:34px;margin-top:6px">5,000 runners</div></div>
-<div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">Ran with us</div><div class="serif" style="font-size:34px;margin-top:6px">Poorna Malavath</div><div style="font-size:14px;color:#B9B3BC;margin-top:6px;line-height:1.45">From Telangana. Became the youngest girl to summit Mount Everest in 2014, at just 13.</div></div>
+<div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">Ran with us</div><div class="serif" style="font-size:34px;margin-top:6px">Poorna Malavath</div><div class="hide-m" style="font-size:14px;color:#B9B3BC;margin-top:6px;line-height:1.45">From Telangana. Became the youngest girl to summit Mount Everest in 2014, at just 13.</div></div>
 </div>
 </section>
 
 
-<section id="pick" class="wrap">
+<nav id="tabbar" class="tabbar" aria-label="Page sections" hidden>
+<button type="button" data-t="races">Races</button><button type="button" data-t="groups">Groups</button><button type="button" data-t="prizes">Prizes</button><button type="button" data-t="lastyear">Last year</button><button type="button" data-t="info">Venue &amp; FAQ</button>
+</nav>
+<section id="pick" class="wrap" data-tab="races">
 <div class="eyebrow">Level select</div>
 <h2 class="h2">Pick your challenge: 5K or 10K</h2>
-<div class="grid" id="races" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
-<button type="button" class="race tap" data-race="5K" aria-pressed="false"><span style="display:flex;justify-content:space-between;align-items:center;width:100%"><span class="eyebrow" style="letter-spacing:.18em">Open to all</span><span class="dot"></span></span><span class="serif" style="font-size:40px;margin-top:14px">5K Fun Run</span><span style="font-size:15px;color:#B9B3BC;margin-top:6px">Walk, jog or run with family and friends.</span><span style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:baseline"><span style="font-size:30px;font-weight:700">₹399</span><s style="font-size:18px;color:#8C8790">₹599</s><span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:#FF8A4C;color:#0B0B0D;padding:4px 8px;border-radius:6px">Early bird</span></span></button>
-<button type="button" class="race tap on" data-race="10K" aria-pressed="true"><span style="display:flex;justify-content:space-between;align-items:center;width:100%"><span class="eyebrow" style="letter-spacing:.18em">Chip-timed · prizes</span><span class="dot"></span></span><span class="serif" style="font-size:40px;margin-top:14px">10K Timed Run</span><span style="font-size:15px;color:#B9B3BC;margin-top:6px">Chase a time. Ranked results in five prize vaults.</span><span style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:baseline"><span style="font-size:30px;font-weight:700">₹499</span><s style="font-size:18px;color:#8C8790">₹699</s><span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:#FF8A4C;color:#0B0B0D;padding:4px 8px;border-radius:6px">Early bird</span></span></button>
+<div class="grid race-grid" id="races" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<button type="button" class="race tap" data-race="5K" aria-pressed="false"><span style="display:flex;justify-content:space-between;align-items:center;width:100%"><span class="eyebrow" style="letter-spacing:.18em">Open to all</span><span class="dot"></span></span><span class="serif" style="font-size:40px;margin-top:14px">5K Fun Run</span><span class="blurb" style="font-size:15px;color:#B9B3BC;margin-top:6px">Walk, jog or run with family and friends.</span><span style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:baseline"><span style="font-size:30px;font-weight:700">₹399</span><s style="font-size:18px;color:#8C8790">₹599</s><span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:#FF8A4C;color:#0B0B0D;padding:4px 8px;border-radius:6px">Early bird</span></span></button>
+<button type="button" class="race tap on" data-race="10K" aria-pressed="true"><span style="display:flex;justify-content:space-between;align-items:center;width:100%"><span class="eyebrow" style="letter-spacing:.18em">Chip-timed · prizes</span><span class="dot"></span></span><span class="serif" style="font-size:40px;margin-top:14px">10K Timed Run</span><span class="blurb" style="font-size:15px;color:#B9B3BC;margin-top:6px">Chase a time. Ranked results in five prize vaults.</span><span style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;align-items:baseline"><span style="font-size:30px;font-weight:700">₹499</span><s style="font-size:18px;color:#8C8790">₹699</s><span style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:#FF8A4C;color:#0B0B0D;padding:4px 8px;border-radius:6px">Early bird</span></span></button>
 </div>
 <div class="card" style="margin-top:16px;padding:22px 24px">
 <div id="unlockTitle" style="font-size:13px;color:#8C8790;margin-bottom:12px">Unlocked with 10K Timed Run</div>
@@ -287,12 +401,12 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 </section>
 
-<section id="squad" class="wrap">
+<section id="squad" class="wrap" data-tab="groups">
 <div class="eyebrow" style="color:#FF8A4C">The group challenge</div>
 <h2 class="serif" style="margin:8px 0 8px;font-weight:600;font-size:clamp(36px,5vw,56px);line-height:1.02">come as a gang.<br><em style="font-weight:500;color:#FF8A4C">leave as legends.</em></h2>
-<p class="lead" style="max-width:620px;font-size:17px">Rally 5 to 100 people. One captain starts the group, everyone joins with the group code. The bigger your group, the higher you climb the leaderboard.</p>
+<p class="lead hide-m" style="max-width:620px;font-size:17px">Rally 5 to 100 people. One captain starts the group, everyone joins with the group code. The bigger your group, the higher you climb the leaderboard.</p>
 <div style="font-size:22px;font-weight:700;margin-bottom:14px"><span style="color:#FF8A4C">1 ·</span> Who's coming with you?</div>
-<div id="groupTypes" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px"></div>
+<div id="groupTypes" class="scroller" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px"></div>
 <div style="display:flex;flex-wrap:wrap;gap:16px">
 <div class="card" style="flex:3 1 440px;min-width:0;border-radius:24px;padding:28px">
 <div id="groupPane">
@@ -327,20 +441,20 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 </section>
 
-<section id="scratch" class="wrap">
+<section id="scratch" class="wrap" data-tab="races">
 <div class="eyebrow">Daily drop</div>
 <h2 class="h2">tap to reveal</h2>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<div class="grid reveal-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
 <button type="button" class="reveal tap"><span class="front"><span class="eyebrow" style="letter-spacing:.16em;display:block">Card 1</span><span class="serif" style="font-size:30px;margin-top:14px;display:block">?</span><span style="font-size:13px;color:#8C8790;margin-top:10px;display:block">Tap to reveal</span></span><span class="back"><span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;display:block">Unlocked</span><span class="serif" style="font-size:26px;margin-top:10px;display:block">Early-bird badge</span><span style="font-size:13px;opacity:.75;margin-top:8px;display:block">Register early once registrations open on 20 December</span></span></button>
 <button type="button" class="reveal tap"><span class="front"><span class="eyebrow" style="letter-spacing:.16em;display:block">Card 2</span><span class="serif" style="font-size:30px;margin-top:14px;display:block">?</span><span style="font-size:13px;color:#8C8790;margin-top:10px;display:block">Tap to reveal</span></span><span class="back"><span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;display:block">Unlocked</span><span class="serif" style="font-size:26px;margin-top:10px;display:block">Finisher medal</span><span style="font-size:13px;opacity:.75;margin-top:8px;display:block">Every finisher takes one home</span></span></button>
 <button type="button" class="reveal tap"><span class="front"><span class="eyebrow" style="letter-spacing:.16em;display:block">Card 3</span><span class="serif" style="font-size:30px;margin-top:14px;display:block">?</span><span style="font-size:13px;color:#8C8790;margin-top:10px;display:block">Tap to reveal</span></span><span class="back"><span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;display:block">Unlocked</span><span class="serif" style="font-size:26px;margin-top:10px;display:block">Captain badge</span><span style="font-size:13px;opacity:.75;margin-top:8px;display:block">Start a group of 5 or more</span></span></button>
 </div>
 </section>
 
-<section id="vault" class="wrap">
+<section id="vault" class="wrap" data-tab="prizes">
 <div class="eyebrow">Prize vault · 10K</div>
 <h2 class="h2">five vaults. fifteen podium spots.</h2>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<div class="grid vault-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
 <div class="card"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">Vault 1</div><h3 class="serif" style="font-size:28px;margin:8px 0 0;font-weight:600">Open Women</h3><div style="font-size:14px;color:#8C8790;margin-top:10px">Top 3 finishers</div></div>
 <div class="card"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">Vault 2</div><h3 class="serif" style="font-size:28px;margin:8px 0 0;font-weight:600">Open Men</h3><div style="font-size:14px;color:#8C8790;margin-top:10px">Top 3 finishers</div></div>
 <div class="card"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">Vault 3</div><h3 class="serif" style="font-size:28px;margin:8px 0 0;font-weight:600">40+ Women</h3><div style="font-size:14px;color:#8C8790;margin-top:10px">Top 3 finishers</div></div>
@@ -350,11 +464,11 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <p style="margin:16px 0 0;font-size:14px;color:#8C8790">Prize money: TBC. Amounts will be announced closer to race day.</p>
 </section>
 
-<section id="fame" class="wrap">
+<section id="fame" class="wrap" data-tab="prizes">
 <div class="eyebrow">Hall of fame · 1st Edition · 10K Timed Run</div>
 <h2 class="h2" style="margin-bottom:8px">the times to beat.</h2>
 <p class="lead">Last year's 10K Timed Run podium. This year, it could be your name up here.</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div class="grid fame-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
 <div style="background:linear-gradient(160deg,#2A1A12,#141317 62%);border:1px solid #3A2A22;border-radius:24px;padding:26px">
 <div style="display:flex;justify-content:space-between;align-items:baseline"><h3 class="serif" style="font-size:30px;margin:0;font-weight:600">Women</h3><span style="font-size:13px;color:#8C8790">10K record to beat</span></div>
 <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:4px"><span style="font-size:14px;color:#FF8A4C">Maripally Uma</span><span style="font-weight:700;font-size:44px;letter-spacing:-.02em;color:#FF8A4C">35:57</span></div>
@@ -377,14 +491,14 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <p style="margin:14px 0 0;font-size:14px;color:#8C8790">1st Edition, 7 March 2026 · 10K Timed Run · official chip times. <a href="https://www.youtube.com/shorts/ZKaiviqTXFQ" target="_blank" rel="noopener">Watch the winners</a></p>
 </section>
 
-<section id="road" class="wrap">
+<section id="road" class="wrap" data-tab="prizes">
 <div class="eyebrow">Community unlocks</div>
 <h2 class="h2" style="margin-bottom:8px">road to 5,000</h2>
 <p class="lead">Every sign-up moves the bar. Hit a milestone, everyone unlocks it.</p>
 <div class="card" style="border-radius:24px;padding:28px">
 <div style="display:flex;justify-content:space-between;font-size:14px;color:#B9B3BC"><span>Registrations open 20 December</span><span>Goal: 5,000</span></div>
 <div style="height:14px;background:#1E1C22;border-radius:999px;margin-top:12px;overflow:hidden"><div style="width:0%;height:100%;background:linear-gradient(90deg,#FF8A4C,#FFB48A);border-radius:999px"></div></div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px">
+<div class="grid ms-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px">
 <div class="ms"><div style="font-weight:700;color:#8C8790">1,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Celebrity guest reveal</div></div>
 <div class="ms"><div style="font-weight:700;color:#8C8790">2,500 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Bonus medal design</div></div>
 <div class="ms"><div style="font-weight:700;color:#8C8790">4,000 · Locked</div><div style="font-size:14px;color:#8C8790;margin-top:4px">Post-run concert</div></div>
@@ -393,11 +507,11 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 </section>
 
-<section class="wrap">
+<section id="leagues" class="wrap" data-tab="groups">
 <div class="eyebrow">Leaderboard</div>
 <h2 class="h2" style="margin-bottom:8px">which gang shows up biggest?</h2>
-<p class="lead">Groups are ranked by how many members finish. Top groups in each league win on stage.</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+<p class="lead hide-m">Groups are ranked by how many members finish. Top groups in each league win on stage.</p>
+<div class="grid league-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
 <div class="card" style="padding:22px"><div style="font-weight:700;font-size:18px">Office teams</div><div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;color:#8C8790;font-size:15px"><span>1 · Your company here</span><span>2 · —</span><span>3 · —</span></div></div>
 <div class="card" style="padding:22px"><div style="font-weight:700;font-size:18px">Running &amp; bike clubs</div><div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;color:#8C8790;font-size:15px"><span>1 · Your club here</span><span>2 · —</span><span>3 · —</span></div></div>
 <div class="card" style="padding:22px"><div style="font-weight:700;font-size:18px">Gated communities</div><div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;color:#8C8790;font-size:15px"><span>1 · Your community here</span><span>2 · —</span><span>3 · —</span></div></div>
@@ -410,7 +524,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 </section>
 
-<section class="wrap">
+<section id="edition1" class="wrap" data-tab="lastyear">
 <div class="eyebrow">1st Edition · 7 March 2026</div>
 <h2 class="h2">1,800+ ran last time. see it.</h2>
 <div class="photos">
@@ -420,7 +534,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <div><img src="/img/runners-10k-course.webp" alt="Runners on the Run for Her 10K course in Gachibowli" width="432" height="768" loading="lazy" decoding="async" style="object-position:center 55%"></div>
 <div><img src="/img/prize-ceremony.webp" alt="Winners on stage at the Run for Her prize ceremony" width="432" height="768" loading="lazy" decoding="async" style="object-position:center 40%"></div>
 </div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:14px">
+<div class="grid reel-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:14px">
 <a class="reel tap" href="https://www.instagram.com/reel/DVlgRykCt_j/" target="_blank" rel="noopener"><div class="pic"><img src="/img/run-for-her-crowd.webp" alt="1st Edition crowd at Gachibowli Stadium" width="540" height="960" loading="lazy" decoding="async"><div class="play"><svg width="64" height="64" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#FF8A4C"/><path d="M18 14 L31 22 L18 30 Z" fill="#0B0B0D"/></svg></div></div><div style="padding:16px"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">1st Edition recap</div><div style="font-size:17px;font-weight:600;margin-top:6px">1,800+ runners, one purpose</div><div style="font-size:13px;color:#8C8790;margin-top:4px">Watch on Instagram · @ideaclinicshq</div></div></a>
 <a class="reel tap" href="https://www.instagram.com/reel/DVv5OwiCuc1/" target="_blank" rel="noopener"><div class="pic"><img src="/img/start-line.webp" alt="Runners at the Run for Her start line" width="432" height="768" loading="lazy" decoding="async"><div class="play"><svg width="64" height="64" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#FF8A4C"/><path d="M18 14 L31 22 L18 30 Z" fill="#0B0B0D"/></svg></div></div><div style="padding:16px"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">Highlights</div><div style="font-size:17px;font-weight:600;margin-top:6px">Together, we ran for health</div><div style="font-size:13px;color:#8C8790;margin-top:4px">Watch on Instagram · @ideaclinicshq</div></div></a>
 <a class="reel tap" href="https://www.instagram.com/reel/DVnlA3LCjEB/" target="_blank" rel="noopener"><div class="pic"><img src="/img/womens-day-run.webp" alt="Women runners at Run for Her on International Women's Day" width="432" height="768" loading="lazy" decoding="async"><div class="play"><svg width="64" height="64" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#FF8A4C"/><path d="M18 14 L31 22 L18 30 Z" fill="#0B0B0D"/></svg></div></div><div style="padding:16px"><div class="eyebrow" style="letter-spacing:.16em;color:#FF8A4C">Women's Day</div><div style="font-size:17px;font-weight:600;margin-top:6px">Yesterday we ran for her</div><div style="font-size:13px;color:#8C8790;margin-top:4px">Watch on Instagram · @ideaclinicshq</div></div></a>
@@ -429,10 +543,10 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </section>
 
 
-<section id="venue" class="wrap">
+<section id="venue" class="wrap" data-tab="info">
 <div class="eyebrow">The venue</div>
 <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:12px">
-<div style="flex:3 1 460px;min-width:0;min-height:320px;border-radius:24px;overflow:hidden"><img src="/img/gachibowli-stadium-aerial.jpg" alt="Aerial view of Gachibowli Stadium (GMC Balayogi Athletic Stadium), Hyderabad" width="1280" height="750" loading="lazy" decoding="async" style="width:100%;height:100%;min-height:320px;object-fit:cover;display:block"></div>
+<div class="venue-img" style="flex:3 1 460px;min-width:0;min-height:320px;border-radius:24px;overflow:hidden"><img src="/img/gachibowli-stadium-aerial.jpg" alt="Aerial view of Gachibowli Stadium (GMC Balayogi Athletic Stadium), Hyderabad" width="1280" height="750" loading="lazy" decoding="async" style="width:100%;height:100%;min-height:320px;object-fit:cover;display:block"></div>
 <div class="card" style="flex:2 1 300px;min-width:0;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
 <h2 class="serif" style="margin:0;font-weight:600;font-size:36px;line-height:1.05">Gachibowli Stadium</h2>
 <address style="font-style:normal;font-size:15px;color:#B9B3BC;line-height:1.55">Practice Courts, GMC Balayogi Athletic Stadium, Gachibowli, Hyderabad. Start and finish at the Practice Courts, minutes from the IT corridor.</address>
@@ -443,7 +557,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 </div>
 </div>
 </section>
-<section id="about" class="wrap" >
+<section id="about" class="wrap" data-tab="info">
 <div class="eyebrow">About the run</div>
 <h2 class="h2" style="margin-bottom:16px">A 5K and 10K run in Hyderabad, for women's health</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;color:#B9B3BC;font-size:16px;line-height:1.65">
@@ -451,7 +565,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <p style="margin:0">The <strong style="color:#F2EEE9">5K Fun Run</strong> is open to everyone: walkers, first-time runners, families and friends. The <strong style="color:#F2EEE9">10K Timed Run</strong> is chip-timed, with podium awards for women and men. Women and men of all ages can take part. Offices, running clubs, gated communities and colleges can enter as a group and compete on the leaderboard. The 1st Edition in March 2026 brought together 1,800+ runners, including Everest summiteer Poorna Malavath.</p>
 </div>
 </section>
-<section id="faq" class="wrap">
+<section id="faq" class="wrap" data-tab="info">
 <div class="eyebrow">Good to know</div>
 <h2 class="h2">Run for Her 2027, Hyderabad: FAQs</h2>
 <div style="display:flex;flex-direction:column;gap:10px">
@@ -474,9 +588,9 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <span>Run for Her 2027 · Sunday 21 March 2027 · Gachibowli Stadium, Hyderabad, Telangana</span>
 </footer>
 
-<div style="position:sticky;bottom:16px;max-width:720px;margin:24px auto 0;padding:0 16px">
+<div class="sticky-bar" style="position:sticky;bottom:16px;max-width:720px;margin:24px auto 0;padding:0 16px">
 <div class="bar-inner" style="background:rgba(23,22,26,.92);border:1px solid #2C2930;border-radius:20px;padding:12px 12px 12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 16px 40px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)">
-<span id="barText" style="font-size:15px"></span>
+<span id="barText" class="bar-text" style="font-size:15px"></span>
 <span style="background:#FF8A4C;color:#0B0B0D;padding:14px 22px;border-radius:14px;font-weight:700;white-space:nowrap">Opens 20 Dec</span>
 </div>
 </div>
@@ -538,6 +652,16 @@ function render(){
  $('barText').textContent=solo?'Solo champion · '+cur.name:gt[1]+' of '+n+' · '+T[level].name+' level';
 }
 render();
+})();
+
+(function(){
+ var mq=window.matchMedia('(max-width:768px)'),bar=document.getElementById('tabbar'),btns=bar.querySelectorAll('button'),secs=document.querySelectorAll('main section[data-tab]'),cur='races';
+ function show(t,scroll){cur=t;btns.forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.t===t))});secs.forEach(function(x){x.classList.toggle('show',x.dataset.tab===t)});if(scroll){var y=bar.getBoundingClientRect().top+window.scrollY;if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'})}}
+ btns.forEach(function(b){b.setAttribute('role','tab');b.onclick=function(){show(b.dataset.t,true)}});
+ bar.setAttribute('role','tablist');
+ function apply(){var on=mq.matches;document.body.classList.toggle('tabbed',on);bar.hidden=!on;if(on)show(cur,false)}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||!mq.matches)return;var el=document.querySelector(a.getAttribute('href'));var sec=el&&el.closest('section[data-tab]');if(sec){show(sec.dataset.tab,false);setTimeout(function(){el.scrollIntoView({behavior:'smooth'})},10)}});
+ (mq.addEventListener?mq.addEventListener('change',apply):mq.addListener(apply));apply();
 })();
 </script>
 </body>
