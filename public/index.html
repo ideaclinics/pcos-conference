@@ -335,6 +335,46 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
  .bar-inner{padding:6px!important;flex-direction:row!important}
  .bar-inner>span:last-child{flex:1;text-align:center;padding:11px!important;font-size:14px!important}
 }
+
+.bar-group{display:none}
+@media (max-width:768px){
+ .tabbar .tab-hot{border-color:#FF8A4C;color:#FF8A4C}
+ .tabbar .tab-hot[aria-selected="true"]{color:#0B0B0D}
+ .hero-cta .cta-group{order:-1;background:#FF8A4C!important;color:#0B0B0D!important;font-weight:700!important;box-shadow:0 8px 24px rgba(255,138,76,.3)!important}
+ .hero-cta .cta-reg{background:#17161A!important;color:#F2EEE9!important;box-shadow:none!important;font-weight:600!important;font-size:12px!important}
+ .hero-cta .cta-reg span:first-child{color:#FF8A4C!important;font-size:9px!important}
+ .bar-open{display:none!important}
+ .bar-group{display:block;flex:1;text-align:center;background:#FF8A4C;color:#0B0B0D!important;text-decoration:none;padding:12px;border-radius:14px;font-weight:700;font-size:15px}
+ #squad{padding-top:14px!important}
+ #squad .eyebrow{display:none}
+ .squad-h{font-size:22px!important;margin:0 0 4px!important;line-height:1.15!important}
+ .squad-h br{display:none}
+ .squad-h em{margin-left:6px}
+ .squad-lead{font-size:13px!important;margin:0 0 10px!important;line-height:1.45!important}
+ #squad>div[style*="font-size:22px"]{font-size:15px!important;margin-bottom:6px!important}
+ #squad>div[style*="flex-wrap:wrap;gap:16px"]{gap:10px!important}
+ #squad .card{padding:12px 14px!important}
+ #groupPane>div:first-child{font-size:15px!important}
+ #groupPane>div[style*="align-items:baseline"]{margin-top:2px!important}
+ #sizeNum{font-size:30px!important}
+ #groupPane>div[style*="margin-top:26px"]{display:none}
+ #tiers{margin-top:8px!important}
+ #squad div[style*="flex:2 1 320px"]{padding:14px!important;gap:6px!important}
+ #squad div[style*="flex:2 1 320px"]>.eyebrow{display:none}
+ #tierName{font-size:24px!important}
+ #perksTitle{margin-top:0!important}
+ #squad div[style*="border-top:1px solid #3A2A22"]{padding-top:8px!important;margin-top:0!important}
+ #total{font-size:22px!important}
+ #ctaText{padding:10px!important;margin-top:2px!important}
+ #waLink{padding:10px!important}
+ .league-grid{display:none!important}
+ #leagues{padding-top:10px!important}
+ #leagues .eyebrow,#leagues .h2{display:none}
+ #leagues div[style*="dashed"]{margin-top:0!important;padding:12px 14px!important;gap:10px!important}
+ #leagues div[style*="dashed"] div[style*="font-size:18px"]{font-size:15px!important}
+ #leagues div[style*="dashed"] div[style*="font-size:15px"]{font-size:13px!important}
+ #leagues div[style*="dashed"] a{padding:10px 14px!important;font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -374,8 +414,8 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <div style="display:flex;justify-content:space-between;padding:8px 3% 0;font-size:13px;font-weight:600;color:#B9B3BC"><span>START</span><span>2.5K</span><span>5K</span><span>7.5K</span><span>10K FINISH</span></div>
 </div>
 <div class="hero-cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
-<span style="background:#F2EEE9;color:#0B0B0D;padding:12px 26px;border-radius:14px;font-weight:700;font-size:17px;box-shadow:0 10px 30px rgba(255,138,76,.18);display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#A9461E">Coming soon</span><span>Registrations open 20 December</span></span>
-<a class="tap" href="#squad" style="background:#17161A;color:#F2EEE9;text-decoration:none;padding:18px 26px;border-radius:14px;font-weight:600;font-size:17px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 24px rgba(0,0,0,.5)">Start a group of 5–100</a>
+<span class="cta-reg" style="background:#F2EEE9;color:#0B0B0D;padding:12px 26px;border-radius:14px;font-weight:700;font-size:17px;box-shadow:0 10px 30px rgba(255,138,76,.18);display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#A9461E">Coming soon</span><span>Registrations open 20 December</span></span>
+<a class="tap cta-group" href="#squad" style="background:#17161A;color:#F2EEE9;text-decoration:none;padding:18px 26px;border-radius:14px;font-weight:600;font-size:17px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 24px rgba(0,0,0,.5)">Start a group of 5–100</a>
 </div>
 <div class="grid stats" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:28px">
 <div class="card" style="border-radius:18px;padding:20px"><div class="eyebrow" style="letter-spacing:.16em">1st Edition</div><div class="serif" style="font-size:34px;margin-top:6px">1,800+ ran</div></div>
@@ -386,7 +426,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 
 
 <nav id="tabbar" class="tabbar" aria-label="Page sections" hidden>
-<button type="button" data-t="races">Races</button><button type="button" data-t="groups">Groups</button><button type="button" data-t="prizes">Prizes</button><button type="button" data-t="lastyear">Last year</button><button type="button" data-t="info">Venue &amp; FAQ</button>
+<button type="button" data-t="groups" class="tab-hot">👥 Groups</button><button type="button" data-t="races">Races</button><button type="button" data-t="prizes">Prizes</button><button type="button" data-t="lastyear">Last year</button><button type="button" data-t="info">Info &amp; FAQ</button>
 </nav>
 <section id="pick" class="wrap" data-tab="races">
 <div class="eyebrow">Level select</div>
@@ -403,8 +443,8 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 
 <section id="squad" class="wrap" data-tab="groups">
 <div class="eyebrow" style="color:#FF8A4C">The group challenge</div>
-<h2 class="serif" style="margin:8px 0 8px;font-weight:600;font-size:clamp(36px,5vw,56px);line-height:1.02">come as a gang.<br><em style="font-weight:500;color:#FF8A4C">leave as legends.</em></h2>
-<p class="lead hide-m" style="max-width:620px;font-size:17px">Rally 5 to 100 people. One captain starts the group, everyone joins with the group code. The bigger your group, the higher you climb the leaderboard.</p>
+<h2 class="serif squad-h" style="margin:8px 0 8px;font-weight:600;font-size:clamp(36px,5vw,56px);line-height:1.02">come as a gang.<br><em style="font-weight:500;color:#FF8A4C">leave as legends.</em></h2>
+<p class="lead squad-lead" style="max-width:620px;font-size:17px">Rally 5 to 100 people. One captain starts the group, everyone joins with the group code. The bigger your group, the higher you climb the leaderboard.</p>
 <div style="font-size:22px;font-weight:700;margin-bottom:14px"><span style="color:#FF8A4C">1 ·</span> Who's coming with you?</div>
 <div id="groupTypes" class="scroller" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px"></div>
 <div style="display:flex;flex-wrap:wrap;gap:16px">
@@ -591,7 +631,7 @@ details p{margin:12px 0 0;color:#B9B3BC;font-size:15px;line-height:1.6}
 <div class="sticky-bar" style="position:sticky;bottom:16px;max-width:720px;margin:24px auto 0;padding:0 16px">
 <div class="bar-inner" style="background:rgba(23,22,26,.92);border:1px solid #2C2930;border-radius:20px;padding:12px 12px 12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 16px 40px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)">
 <span id="barText" class="bar-text" style="font-size:15px"></span>
-<span style="background:#FF8A4C;color:#0B0B0D;padding:14px 22px;border-radius:14px;font-weight:700;white-space:nowrap">Opens 20 Dec</span>
+<span class="bar-open" style="background:#FF8A4C;color:#0B0B0D;padding:14px 22px;border-radius:14px;font-weight:700;white-space:nowrap">Opens 20 Dec</span><a class="bar-group" href="#squad">👥 Start a group · 5–100</a>
 </div>
 </div>
 </div>
@@ -655,7 +695,7 @@ render();
 })();
 
 (function(){
- var mq=window.matchMedia('(max-width:768px)'),bar=document.getElementById('tabbar'),btns=bar.querySelectorAll('button'),secs=document.querySelectorAll('main section[data-tab]'),cur='races';
+ var mq=window.matchMedia('(max-width:768px)'),bar=document.getElementById('tabbar'),btns=bar.querySelectorAll('button'),secs=document.querySelectorAll('main section[data-tab]'),cur='groups';
  function show(t,scroll){cur=t;btns.forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.t===t))});secs.forEach(function(x){x.classList.toggle('show',x.dataset.tab===t)});if(scroll){var y=bar.getBoundingClientRect().top+window.scrollY;if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'})}}
  btns.forEach(function(b){b.setAttribute('role','tab');b.onclick=function(){show(b.dataset.t,true)}});
  bar.setAttribute('role','tablist');
