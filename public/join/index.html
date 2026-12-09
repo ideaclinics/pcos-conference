@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Invitation to Partner · IDEACLINICS &amp; DrDia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --orange:#e8692b; --green:#1f5c3a; --blue:#1d4f91; --ink:#1c1c1c; --muted:#5b6168; --line:#e3e6e8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:Poppins, system-ui, sans-serif; color:var(--ink); background:#f6f8f7; }
+  .wrap { max-width:520px; margin:0 auto; padding:28px 18px 40px; }
+  .logos { display:flex; align-items:center; justify-content:center; gap:18px; }
+  .logos img { height:56px; }
+  .logos .sep { width:1px; height:48px; background:var(--line); }
+  .drdia { font-weight:700; font-size:30px; color:var(--blue); line-height:1; }
+  .drdia b { color:var(--orange); }
+  .drdia small { display:block; font-size:10px; font-weight:500; color:var(--blue); margin-top:4px; }
+  h1 { font-size:22px; text-align:center; margin:24px 0 6px; color:var(--green); }
+  .lead { text-align:center; color:var(--muted); margin:0 0 18px; font-size:15px; }
+  .event { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:14px; text-align:center; margin-bottom:18px; }
+  .event strong { color:var(--green); }
+  form { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; }
+  label { display:block; font-size:13px; font-weight:500; margin:12px 0 5px; }
+  label:first-child { margin-top:0; }
+  input, select { width:100%; font:inherit; font-size:15px; padding:10px 12px; border:1px solid #cfd4d8; border-radius:8px; background:#fff; }
+  input:focus, select:focus { outline:2px solid var(--orange); border-color:transparent; }
+  .row { display:flex; gap:10px; }
+  .row > div { flex:1; }
+  .mode { display:flex; gap:10px; }
+  .mode label { flex:1; margin:0; display:flex; align-items:center; gap:8px; border:1px solid #cfd4d8; border-radius:8px; padding:10px 12px; font-weight:400; cursor:pointer; }
+  .mode input { width:auto; }
+  button { width:100%; margin-top:18px; padding:13px; font:inherit; font-weight:600; font-size:16px; color:#fff; background:linear-gradient(90deg,var(--orange),var(--green)); border:0; border-radius:10px; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  .msg { margin-top:12px; font-size:14px; text-align:center; }
+  .msg.err { color:#b3261e; }
+  .done { text-align:center; padding:10px 0; }
+  .done h2 { color:var(--green); margin:0 0 6px; font-size:20px; }
+  footer { text-align:center; font-size:13px; color:var(--muted); margin-top:18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logos">
+    <img src="/idea-logo.png" alt="IDEA Clinics">
+    <span class="sep"></span>
+    <div class="drdia">Dr<b>Dia</b><small>Complete Care. Right at Home.</small></div>
+  </div>
+
+  <h1>Invitation to Partner</h1>
+  <p class="lead">Partner with IDEACLINICS &amp; DrDia to build India's National Institute for Endocrinology.</p>
+
+  <div class="event">
+    <strong>Sunday, 20th December</strong> · Fairfield by Marriott, Gachibowli, Hyderabad<br>
+    In person or over Zoom
+  </div>
+
+  <form id="f" novalidate>
+    <label for="full_name">Full name</label>
+    <input id="full_name" name="full_name" required autocomplete="name" placeholder="Dr.">
+    <div class="row">
+      <div><label for="mobile">Mobile</label>
+        <input id="mobile" name="mobile" type="tel" required inputmode="numeric" autocomplete="tel" maxlength="13"></div>
+      <div><label for="city">City</label>
+        <input id="city" name="city" required autocomplete="address-level2"></div>
+    </div>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required autocomplete="email">
+    <label for="institution">Clinic / Hospital</label>
+    <input id="institution" name="institution">
+    <label>Joining</label>
+    <div class="mode">
+      <label><input type="radio" name="mode" value="In person" required> In person</label>
+      <label><input type="radio" name="mode" value="Zoom"> Zoom</label>
+    </div>
+    <button type="submit">Register</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+
+  <footer>An exclusive opportunity for endocrinologists<br>Team IDEACLINICS &amp; DrDia</footer>
+</div>
+<script>
+  const f = document.getElementById("f"), msg = document.getElementById("msg");
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f));
+    for (const k of ["full_name", "mobile", "city", "email", "mode"]) d[k] = (d[k] || "").trim();
+    const digits = d.mobile.replace(/\D/g, "");
+    let err = "";
+    if (!d.full_name) err = "Please enter your name.";
+    else if (digits.length < 10) err = "Please enter a valid mobile number.";
+    else if (!d.city) err = "Please enter your city.";
+    else if (!/^\S+@\S+\.\S+$/.test(d.email)) err = "Please enter a valid email.";
+    else if (!d.mode) err = "Please choose In person or Zoom.";
+    if (err) { msg.className = "msg err"; msg.textContent = err; return; }
+    const btn = f.querySelector("button");
+    btn.disabled = true; msg.className = "msg"; msg.textContent = "Submitting…";
+    try {
+      const r = await fetch("/api/register", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ form_type: "partner", full_name: d.full_name, mobile: d.mobile, email: d.email,
+          city: d.city, institution: d.institution || "", topic_interest: d.mode, professional_category: "Endocrinologist" }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) throw new Error(j.error || "Something went wrong.");
+      f.innerHTML = '<div class="done"><h2>Thank you, ' + d.full_name.replace(/[<>&]/g, "") + '</h2><p>We will be in touch with details for 20th December.</p></div>';
+    } catch (ex) {
+      btn.disabled = false; msg.className = "msg err"; msg.textContent = ex.message + " Please try again.";
+    }
+  });
+</script>
+</body>
+</html>

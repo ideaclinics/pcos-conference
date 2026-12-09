@@ -5,6 +5,28 @@ import { handleLive } from "./live.js";
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const host = url.hostname;
+
+    // join.ideaclinics.com: partner invitation form. Hidden from search engines.
+    if (host.startsWith("join.")) {
+      if (url.pathname === "/robots.txt")
+        return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain" } });
+      if (url.pathname === "/api/register") {
+        if (request.method === "POST") return onRequestPost({ request, env, ctx });
+        if (request.method === "OPTIONS") return onRequestOptions();
+        return new Response("Method not allowed", { status: 405 });
+      }
+      const path = url.pathname === "/" ? "/join/" : url.pathname;
+      if (path !== "/join/" && path !== "/idea-logo.png") return Response.redirect(url.origin + "/", 302);
+      const res = await env.ASSETS.fetch(new Request(url.origin + path, request));
+      const out = new Response(res.body, res);
+      out.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return out;
+    }
+
+    // pmos. and foot. events are over: send visitors to the main site (API stays up for the Sheets sync).
+    if ((host.startsWith("pmos.") || host.startsWith("foot.")) && !url.pathname.startsWith("/api/"))
+      return Response.redirect("https://ideaclinics.com/", 301);
 
     if (url.pathname === "/api/register") {
       if (request.method === "POST") return onRequestPost({ request, env, ctx });

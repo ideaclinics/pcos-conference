@@ -1,6 +1,6 @@
 // POST /api/register -> writes conference/webinar registrations to D1 (binding: DB)
 const REQUIRED_BASE = ["form_type", "full_name", "mobile"];
-const FORM_TYPES = ["conference", "webinar", "foot_doctor", "foot_public"];
+const FORM_TYPES = ["conference", "webinar", "foot_doctor", "foot_public", "partner"];
 // Email is mandatory for every form except the public foot webcast.
 const EMAIL_OPTIONAL = ["foot_public"];
 
